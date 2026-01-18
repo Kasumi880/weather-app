@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>weather-app</title>
+  </head>
+  <body>
+    <h1>Weather App</h1>
+    
+    <!-- rearch form -->
+    <form id="form">
+      <input id="cityInput" placeholder="e.g Melbourne">
+      <button>Search</button>
+    </form>
+    
+    <!-- Loading / error message  -->
+
+  <p id="status"></p>
+
+    <section id="result" hidden>
+      <h2 id="cityName"></h2>
+      <p>Tempreature: <span id="temp">°C</span></p>
+
+    </section>
+    
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
